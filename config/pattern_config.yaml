@@ -1,0 +1,100 @@
+pii_fields:
+  - field_name: "street"
+    qualifier_for_abbr: "address"
+    overrides: {"address": ["addr"]}
+    suff_num_range: 3
+
+  - field_name: "streetLane"
+    qualifier_for_abbr: ""
+    overrides:
+    suff_num_range: 0
+
+  - field_name: "address"
+    qualifier_for_abbr: "number"
+    overrides: {"number": ["num","no","nbr"]}
+    suff_num_range: 3
+
+  - field_name: "TaxIdentification"
+    qualifier_for_abbr: "number"
+    overrides: {"number": ["num","no","nbr"]}
+    suff_num_range: 0
+
+  - field_name: "TaxIdentification"
+    qualifier_for_abbr: "number"
+    overrides: {"number": ["num","no","nbr"]}
+    suff_num_range: 0
+
+  - field_name: "EmployerIdentification"
+    qualifier_for_abbr: "number"
+    overrides: {"number": ["num","no","nbr"]}
+    suff_num_range: 0
+
+  - field_name: "Employer"
+    qualifier_for_abbr: "Identifier"
+    overrides: {"Identifier": ["id"]}
+    suff_num_range: 0
+
+  - field_name: "SocialSecurity"
+    qualifier_for_abbr: "Number"
+    overrides: {"number": ["num","no","nbr"]}
+    suff_num_range: 0
+
+  - field_name: "HealthInsuranceClaim"
+    qualifier_for_abbr: "Number"
+    overrides: {"number": ["num","no","nbr"]}
+    suff_num_range: 0
+
+  - field_name: "Account"
+    qualifier_for_abbr: "Number"
+    overrides: {"number": ["num","no","nbr"]}
+    suff_num_range: 3
+
+  - field_name: "LicensePlate"
+    qualifier_for_abbr: "Number"
+    overrides: {"number": ["num","no","nbr"]}
+    suff_num_range: 3
+
+  - field_name: "FirstName"
+    qualifier_for_abbr: ""
+    overrides:
+    suff_num_range: 0
+
+  - field_name: "FullName"
+    qualifier_for_abbr: ""
+    overrides:
+    suff_num_range: 0
+
+  - field_name: "LastName"
+    qualifier_for_abbr: ""
+    overrides:
+    suff_num_range: 0
+
+  - field_name: "FamilyName"
+    qualifier_for_abbr: ""
+    overrides:
+    suff_num_range: 0
+
+  - field_name: "given"
+    qualifier_for_abbr: ""
+    overrides:
+    suff_num_range: 0
+
+  - field_name: "birth" #dob to be added in main config
+    qualifier_for_abbr: "date"
+    overrides: {"date": ["dt"]}
+    suff_num_range: 0
+
+  - field_name: "email" #dob to be added in main config
+    qualifier_for_abbr: "address"
+    overrides: {"address": ["addr"]}
+    suff_num_range: 3
+
+
+
+
+
+
+
+
+
+

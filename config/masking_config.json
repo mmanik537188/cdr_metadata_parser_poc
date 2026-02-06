@@ -1,0 +1,40 @@
+{
+ "ssn": {
+   "use_default": true,
+   "default_value": "000-00-0000",
+   "patterns": [
+     "\\b\\d{3}-\\d{2}-\\d{4}\\b",
+     "\\b\\d{9}\\b"
+   ]
+ },
+ "tin": {
+   "use_default": true,
+   "default_value": "00-0000000",
+   "patterns": []
+ },
+ "providertin": {
+   "use_default": true,
+   "default_value": "00-0000000",
+   "patterns": []
+ },
+ "ein": {
+   "use_default": true,
+   "default_value": "00-0000000",
+   "patterns": []
+ },
+ "employeridentificationnumber": {
+   "use_default": true,
+   "default_value": "00-0000000",
+   "patterns": []
+ },
+ "hicn": {
+   "use_default": true,
+   "default_value": "001001001A",
+   "patterns": []
+ },
+ "healthinsuranceclaimnumber": {
+   "use_default": true,
+   "default_value": "001001001A",
+   "patterns": []
+ }
+}

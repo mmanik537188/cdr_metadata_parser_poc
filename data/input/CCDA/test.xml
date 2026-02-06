@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ClinicalDocument>
+<patient>
+<firstName>John</firstName>
+<lastName>Doe</lastName>
+<FamilyName>Doe</FamilyName>
+<!-- SSN variations -->
+<ssn>123-45-6789</ssn>
+<ssn1>987-65-4321</ssn1>
+<patient_ssn>111-22-3333</patient_ssn>
+<subscriberSSNNumber>222-33-4444</subscriberSSNNumber>
+<!-- TIN / EIN -->
+<taxIdentificationNumber>12-3456789</taxIdentificationNumber>
+<EmployerIdentificationNum>98-7654321</EmployerIdentificationNum>
+<!-- Should mask because pattern inside text -->
+<notes>
+           Patient SSN is 999-88-7777 and backup is 888776666.
+</notes>
+<!-- Email -->
+<emailAddress>john.doe@gmail.com</emailAddress>
+<contact>
+           Reach patient at test_user@yahoo.com for reports.
+</contact>
+<!-- Should NOT mask if flag = false -->
+<providerTin>11-1111111</providerTin>
+<!-- Address variations -->
+<address>742 Evergreen Terrace</address>
+<address1>Apartment 5B</address1>
+<streetAddress>Evergreen Terrace</streetAddress>
+<!-- HICN -->
+<hcin>ABC1234567</hcin>
+<healthInsuranceClaimNumber>ZXY9876543</healthInsuranceClaimNumber>
+</patient>
+</ClinicalDocument>
